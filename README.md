@@ -135,3 +135,5 @@ baseline پیش از framework در commit 326f77b و artifacts/baseline-before-
 ```
 
 فایل‌های فعلی و مدارک، توسط عامل کدنویسی تهیه شده‌اند؛ student review/contribution بدون شاهد گزارش نمی‌شود.
+
+[راهنمای دفاع اسلاید ۹ و مقایسهٔ ۲۷ تصمیم معماری](docs/05-architecture/decision-review.md)
